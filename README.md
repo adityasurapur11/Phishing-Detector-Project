@@ -1,4 +1,4 @@
-# 🛡️ ShieldScan AI: Phishing URL Detector
+# 🛡️ PhishGuard: Phishing URL Detector
 
 ShieldScan AI is a high-performance, multi-layered phishing detection system that combines **Traditional Heuristics**, **Verified Domain Databases**, and **Deep Learning (URLNet)** to identify malicious links in real-time.
 
